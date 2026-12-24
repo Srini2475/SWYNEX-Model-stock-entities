@@ -1,0 +1,8 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (practice-data.csv),"24 movement records and 8 unique items loaded successfully","Loaded 24 records with 8 unique items; first ID=MOVEMENT-0001",PASS,evidence/validation-log.txt — T01
+T02,Missing or empty input (header only),"Input rejected with clear empty-record message","Rejected: Input contains no movement records",PASS,evidence/validation-log.txt — T02
+T03,Constraint violation (quantity = 0),"Record rejected because quantity must be > 0","Rejected: Invalid data at line 2: Quantity must be greater than zero",PASS,evidence/validation-log.txt — T03
+T04,Missing required value (blank SKU),"Record rejected because SKU must not be blank","Rejected: Invalid data at line 2: SKU must not be blank",PASS,evidence/validation-log.txt — T04
+T05,Duplicate movement_id,"Duplicate movement ID rejected with line number","Rejected: Duplicate movement_id 'MOVEMENT-TEST-003' at line 3",PASS,evidence/validation-log.txt — T05
+T06,Invalid direction ('transfer'),"Record rejected with allowed direction values","Rejected: Invalid data at line 2: Invalid direction 'transfer'. Expected 'in' or 'out'",PASS,evidence/validation-log.txt — T06
+T07,Item identity and reuse,"Equal SKUs match via equals/hashCode and share one Item instance","equals/hashCode match=true, shared Item instance for SKU-001=true",PASS,evidence/validation-log.txt — T07

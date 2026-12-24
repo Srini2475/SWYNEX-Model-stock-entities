@@ -1,0 +1,2 @@
+movement_id,sku,direction,quantity,warehouse
+MOVEMENT-TEST-004,SKU-TEST,transfer,3,WH-A

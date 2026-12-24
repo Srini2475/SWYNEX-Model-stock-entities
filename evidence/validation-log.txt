@@ -1,0 +1,13 @@
+Validation Run Report (Synthetic Practice & Test Inputs)
+================================================================================================
+STATUS  TEST CASE                    OBSERVED RESULT
+------------------------------------------------------------------------------------------------
+PASS    T01 Normal input             Loaded 24 records with 8 unique items; first ID=MOVEMENT-0001
+PASS    T02 Empty input              Rejected: Input contains no movement records
+PASS    T03 Zero quantity            Rejected: Invalid data at line 2: Quantity must be greater than zero
+PASS    T04 Blank SKU                Rejected: Invalid data at line 2: SKU must not be blank
+PASS    T05 Duplicate movement_id    Rejected: Duplicate movement_id 'MOVEMENT-TEST-003' at line 3
+PASS    T06 Invalid direction        Rejected: Invalid data at line 2: Invalid direction 'transfer'. Expected 'in' or 'out'
+PASS    T07 Item identity and reuse  equals/hashCode match=true, shared Item instance for SKU-001=true
+------------------------------------------------------------------------------------------------
+Validation summary: 7/7 passed.
